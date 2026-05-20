@@ -1,0 +1,241 @@
+<!doctype html> <!--  HTML5 belgesi -->
+<html lang="tr"> <!-- Sayfanın dilinin Türkçe olduğunu belirtir -->
+  <head> <!-- Sayfada görünmeyen, arka planda çalışan ayarların bulunduğu bölüm -->
+    <meta charset="UTF-8" /> <!-- Türkçe karakterlerin (ş,ğ,ü,ç) düzgün görünmesini sağlar -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- Mobil cihazlarda sayfanın doğru boyutta görünmesini sağlar -->
+    <title>GNP Mekatronik</title> <!-- Tarayıcı sekmesinde görünen başlık -->
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Orbitron:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    /> <!-- Google'dan Space Grotesk ve Orbitron yazı tiplerini internetten yükler -->
+    <link rel="stylesheet" href="style.css" /> <!-- style.css dosyasını bağlar -->
+  </head>
+  <body>  <!-- Sayfada gözüken her şey bu etiketin içine yazılır -->
+    <nav> <!-- Üst navigasyon/menü çubuğu -->
+      <a href="index.html" class="logo"> <!-- Logoya tıklanınca sayfanın en üstüne döner -->
+        <div class="logo-icon">GNP</div> <!-- Logonun simge/ikon kısmı -->
+        <span class="logo-text">GNP <span>MEKATRONİK</span></span> <!-- Logonun yazı kısmı, MEKATRONİK ayrı span içinde çünkü farklı renk/stil verilecek -->
+      </a>
+      <ul class="nav-links"> <!-- Menü linklerinin listesi -->
+        <li><a href="index.html">Ana Sayfa</a></li> <!-- Ana sayfaya giden link -->
+        <li><a href="Hizmetler.html">Hizmetler</a></li> <!-- Hizmetler sayfasına giden link -->
+        <li><a href="Hakkımızda.html">Hakkımızda</a></li> <!-- Hakkımızda sayfasına giden link -->
+        <li><a href="GaleriVeProjeler.html">Projeler</a></li> <!-- Galeri ve Projeler sayfasına giden link -->
+        <li><a href="iletisim.html">İletişim</a></li> <!-- İletişim sayfasına giden link -->
+      </ul>
+    </nav>
+     <script src="script.js"></script> <!-- js' ye bağlanmam için kullandığım metod-->
+  </body>
+</html>
+
+    <section class="hero" id="hero"> <!-- Sayfanın ilk büyük bölümü (hero=karşılama alanı), id ile CSS/JS'den hedeflenebilir -->
+      <div class="hero-bg"></div> <!-- Arka plan efekti için boş div, görsel detaylar CSS'de tanımlı -->
+      <div class="grid-lines"></div> <!-- Arka plandaki ızgara/grid çizgileri efekti, tamamen dekoratif -->
+      <div class="hero-visual"> <!-- Sağ taraftaki görsel alanını saran kutu -->
+        <img
+          class="hero-img"
+          src="assets/unnamed.png" 
+          alt="industrial robot" />
+          <!-- Unsplash'tan endüstriyel robot görseli, w=900 genişlik q=80 kalite demek -->
+           <!-- Görsel yüklenemezse veya ekran okuyucularda gösterilen açıklama metni -->
+        
+        <div class="hero-overlay"></div> <!-- Görselin üzerine binen yarı saydam karartma/renk katmanı -->
+      </div>
+      <div class="hero-content"> <!-- Sol taraftaki tüm yazı ve butonları saran ana kutu -->
+        <div class="hero-badge fade-in"> <!-- Küçük etiket/rozet kutusu, fade-in ile sayfa açılınca yavaşça belirir -->
+          <span class="badge-dot"></span> <!-- Etiketin yanındaki küçük renkli nokta, CSS ile şekillendirilmiş -->
+          Teknoloji Üretime Değer Katar
+        </div>
+        <h1 class="fade-in delay-1"> <!-- Ana başlık, delay-1 ile badge'den biraz geç belirir -->
+          Endüstriyel <span class="accent">Otomasyon</span> ve Yazılım Çözümleri <!-- "Otomasyon" kelimesi ayrı span içinde çünkü farklı renk/vurgu verilecek -->
+        </h1>
+        <p class="fade-in delay-2"> <!-- Açıklama paragrafı, delay-2 ile h1'den biraz daha geç belirir -->
+          Projeniz ile ilgili fikir mi almak istiyorsunuz?
+        </p>
+        <div class="hero-btns fade-in delay-3"> <!-- İki butonu yan yana tutan kutu, delay-3 ile onlardan sonra belirir -->
+          <button class="btn-primary"> <a href="iletisim.html">Teklif Al</a></button> <!-- Ana aksiyon butonu, genelde dolu/renkli stil -->
+         <a href="GaleriVeProjeler.html" class="btn-secondary">Projelerimizi İncele →</a>
+ <!-- İkincil buton, genelde kenarlıklı/şeffaf stil, ok yönlendirme için -->
+        </div>
+        <div class="hero-stats fade-in delay-4"> <!-- İstatistik kutularını yan yana tutan alan, en son belirir -->
+          <div class="stat-item"> <!-- Tek bir istatistik kutusu -->
+            <div class="stat-num">20+</div> <!-- İstatistiğin büyük sayısal değeri -->
+            <div class="stat-label">Uzman Ekip</div> <!-- Sayının altındaki açıklama etiketi -->
+          </div>
+          <div class="stat-item"> <!-- 2. istatistik kutusu -->
+            <div class="stat-num">150+</div>
+            <div class="stat-label">Proje</div>
+          </div>
+          <div class="stat-item"> <!-- 3. istatistik kutusu -->
+            <div class="stat-num">%30</div>
+            <div class="stat-label">Verim Artışı</div>
+          </div>
+          <div class="stat-item"> <!-- 4. istatistik kutusu -->
+            <div class="stat-num">7/24</div>
+            <div class="stat-label">Teknik Destek</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+  <section class="services" id="services"> <!-- Hizmetler bölümü, id="services" sayesinde menüdeki Hizmetler linkine tıklanınca sayfa direkt buraya kayar -->
+      <div class="services-header"> <!-- Bölümün üst kısmındaki başlık grubunu bir arada tutan kutu, içindeki elemanları ortalamak/hizalamak için CSS bunu hedefler -->
+        <div class="section-tag"></div> <!-- Başlığın üstünde küçük renkli bir etiket, ziyaretçiye hangi bölümde olduğunu söyler -->TEKNOLOJİYE DOKUNUN
+        <h2 class="section-title">Projeniz ile ilgili fikir alın</h2> <!-- Bölümün ana başlığı, h1 hero'da kullanıldığı için burada h2 kullanıldı, arama motorları başlık sıralamasına bakar -->
+        <p class="section-sub"> <!-- Başlığı destekleyen kısa açıklama metni, ziyaretçiye sunulan hizmetler hakkında genel bilgi verir -->Endüstriyel Otomasyon ve Yazılım Çözümleri
+          
+        </p>
+      </div>
+      <div class="services-grid"> <!-- Hizmet kartlarını yan yana dizen kapsayıcı kutu, CSS'de bu kutuya display:grid veya display:flex verilmiş olması gerekir ki kartlar yan yana dizilsin -->
+
+        <div class="service-card"> 
+        <img src="assets/unnamed.jpg" alt="AR-GE Hizmeti">
+
+          <!-- Tek bir hizmeti anlatan kart kutusunun başlangıcı, hover efekti gölge kenarlık gibi stiller CSS'de bu class'a verilir -->
+          <div class="svc-icon">🔬</div> <!-- Kartın en üstündeki emoji, ziyaretçinin kartın konusunu tek bakışta anlamasını sağlar -->
+          <div class="svc-title">AR-GE</div> <!-- Kartın başlığı, hizmetin adını gösterir, CSS'de bu class'a genelde büyük ve kalın font verilir -->
+          <div class="svc-text"> <!-- Hizmeti anlatan açıklama metni, CSS'de bu class'a genelde küçük ve soluk renk verilir ki başlıktan görsel olarak ayrışsın -->
+            Yeni teknolojileri araştırıyor, işinize değer katacak yenilikçi
+            çözümler geliştiriyoruz.
+          </div>
+          <div class="svc-link"><a href="GaleriVeProjeler.html">Detaylı İncele →</a>
+          </div> <!-- Kartın altındaki tıklanabilir görünümlü metin, ziyaretçiyi o hizmetin detay sayfasına yönlendirmek için, ok işareti tıklanabilir -->
+        </div>
+
+        <div class="service-card">
+           <img src="assets/unnamed (1).jpg" alt="AR-GE Hizmeti">
+          <!-- 2. kartın başlangıcı, service-card class'ı sayesinde 1. kartla tamamen aynı CSS stilleri otomatik uygulanır, her kart için ayrı ayrı stil yazmak gerekmez -->
+          <div class="svc-icon">⚙️</div> 
+          <!-- Dişli emojisi, otomasyon/mekanik konusunu simgeliyor -->
+          <div class="svc-title">Otomasyon</div> <!-- 2. kartın başlığı -->
+          <div class="svc-text"> <!-- 2. kartın açıklama metni -->
+            PLC, SCADA, HMI ve endüstriyel otomasyon sistemleri ile üretiminizi
+            ileri taşıyoruz.
+          </div>
+          <div class="svc-link"><a href="GaleriVeProjeler.html">Detaylı İncele →</a>
+          </div> <!-- 2. kartın yönlendirme linki -->
+        </div>
+
+        <div class="service-card">
+          <img src="assets/unnamed (2).jpg" alt="AR-GE Hizmeti">
+          <!-- 3. kartın başlangıcı, yapı diğerleriyle tamamen aynı -->
+          <div class="svc-icon">💻</div> <!-- Bilgisayar emojisi, yazılım konusunu simgeliyor -->
+          <div class="svc-title">Yazılım</div> <!-- 3. kartın başlığı -->
+          <div class="svc-text"> <!-- 3. kartın açıklama metni -->
+            Web, masaüstü ve özel yazılım geliştirme hizmetleri ile dijital
+            dönüşümünüze destek oluyoruz.
+          </div>
+      
+        <div class="svc-link">
+          <a href="GaleriVeProjeler.html">Detaylı İncele →</a>
+          <!-- 3. kartın yönlendirme linki -->
+        </div>
+        </div>
+
+        <div class="service-card"> 
+          <img src="assets/unnamed (3).jpg" alt="AR-GE Hizmeti">
+          <!-- 4. kartın başlangıcı, bu tekrar eden yapıya programlamada "component" mantığı denir, ileride JavaScript ile dinamik olarak da üretilebilir -->
+          <div class="svc-icon">📱</div> <!-- Telefon emojisi, mobil uygulama konusunu simgeliyor -->
+          <div class="svc-title">Mobil Uygulama</div> <!-- 4. kartın başlığı -->
+          <div class="svc-text"> <!-- 4. kartın açıklama metni -->
+            İş süreçlerinizi mobil platformlara taşıyarak her zaman, her yerde
+            kontrol imkanı sağlıyoruz.
+          </div>
+          <div class="svc-link"><a href="GaleriVeProjeler.html">Detaylı İncele →</a>
+          </div> <!-- 4. kartın yönlendirme linki -->
+        </div>
+
+      </div>
+    </section>
+    <section class="about-section"> <!-- Hakkımızda bölümünün kapsayıcısı -->
+      <div class="about-content"> <!-- İçeriği ortalayıp hizalamak için sarmalayıcı kutu -->
+        <p class="fade-in delay-2"> <!-- Şirket tanıtım paragrafı, sayfa açılınca yavaşça belirir -->
+           Eksiksiz Hizmet Deneyimi GNP Mekatronik olarak ar-ge, yazılım ve
+          otomasyon alanlarında mühendislik becerilerimizi kullanarak,
+          müşterilerimize yüksek kaliteli ürünler ve hizmetler sunmak amacıyla
+          çalışırız. İş ortaklarımızın ihtiyaçlarını anlamak, onlarla yakın
+          işbirliği yapmak ve en son teknolojileri kullanarak yenilikçi çözümler
+          üretmek için özverili bir şekilde çalışırız.Ekibimizin yeteneklerini
+          sürekli geliştirerek sektörde öncü olmaya devam ederiz.
+          Müşterilerimize inovasyon ve mükemmeliyet odaklı çözümler sunarak,
+          üretim süreçlerini optimize etmelerine ve rekabet avantajı elde
+          etmelerine yardımcı olmak için teknolojik gelişmeleri takip eder ve
+          müşterilerimize sunarız.
+        </p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footer"> <!-- Sayfanın en alt kısmı, id ile menüden direkt buraya zıplanabilir -->
+      <div class="footer-grid"> <!-- Footer içeriğini yan yana sütunlara bölen ızgara kutusu -->
+        <div class="footer-brand"> <!-- Logonun ve marka bilgisinin bulunduğu sol sütun -->
+      <a
+            href="#"
+            class="logo"
+            style="margin-bottom: 1rem; display: inline-flex" 
+          >
+          <!-- Logoya tıklayınca sayfanın en üstüne döner -->      
+          <!-- Direkt buraya yazılmış stil, normalde CSS dosyasında olması daha temiz ama küçük ayarlar için burada yazılmış -->
+           <div class="logo-icon">GNP</div> <!-- Logonun kısa kısaltma kutusu -->
+            <span class="logo-text" style="margin-left: 10px"> <!-- Logo yanındaki tam isim, style ile solundan 10px boşluk bırakılmış -->
+              GNP <span>MEKATRONİK</span> <!-- MEKATRONİK ayrı span içinde çünkü CSS'de farklı renk verilecek -->
+            </span>
+          </a>
+          <p class="footer-desc"> <!-- Markanın kısa tanıtım cümlesi, logonun hemen altında görünür -->
+            Endüstriyel otomasyon ve yazılım alanlarında yenilikçi çözümler
+            sunarak işletmelerin geleceğini tasarlıyoruz.
+          </p>
+          <div class="socials"> <!-- Sosyal medya butonlarını yan yana tutan kutu -->
+            <div class="social-btn">in</div> <!-- LinkedIn butonu, "in" LinkedIn'in kısaltması -->
+            <div class="social-btn">fb</div> <!-- Facebook butonu -->
+            <div class="social-btn">ig</div> <!-- Instagram butonu -->
+            <div class="social-btn">yt</div> <!-- YouTube butonu -->
+          </div>
+        </div>
+       <div class="footer-col"> <!-- Footerı sütunlara bölüyoruz, bu birinci sütun -->
+          <h4>Hızlı Linkler</h4> <!-- Sütunun başlığı, h4 küçük bir başlık demek, h1 en büyük h6 en küçük -->
+          <ul class="footer-links"> <!-- ul = unordered list yani sırasız liste, içine li koyarak madde madde şeyler yazarız -->
+            <li><a href="#">Ana Sayfa</a></li> <!-- li = liste maddesi, a = tıklanabilir link, # şu an hiçbir yere gitmiyor sadece yer tutucu -->
+            <li><a href="#">Hizmetlerimiz</a></li> <!-- aynı yapı, sadece yazı farklı -->
+            <li><a href="#">Hakkımızda</a></li>
+            <li><a href="#">Projeler</a></li>
+            <li><a href="#">İletişim</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col"> <!-- İkinci sütun, birincisiyle tamamen aynı yapı sadece içerik farklı -->
+          <h4>Hizmetler</h4>
+        <ul class="footer-links"> <!-- ul = unordered list, yani noktalı liste demek, sıra numarası olmadan madde madde yazar -->
+            <li><a href="#">AR-GE</a></li> <!-- li = list item yani liste maddesi, içindeki a etiketi onu tıklanabilir yapıyor, # şu an boş bırakılmış ileride gerçek sayfa adresi yazılacak -->
+            <li><a href="#">Otomasyon</a></li> <!-- aynı yapı -->
+            <li><a href="#">Yazılım</a></li> <!-- aynı yapı -->
+            <li><a href="#">Mobil Uygulama</a></li> <!-- aynı yapı -->
+          </ul> <!-- ul burada kapanıyor, açılan her etiket kapatılmazsa sayfa bozulur -->
+        </div> <!-- üstteki footer-col div'i burada kapanıyor -->
+
+        <div class="footer-col"> <!-- Üçüncü sütun, iletişim bilgileri burada -->
+          <h4>İletişim</h4>
+          <div class="contact-item"> <!-- Bir satır iletişim bilgisi, emoji ve yazıyı yan yana koyuyoruz -->
+            <span>📍</span> <!-- span içine koyulan her şey yan yana durur, burada sadece emoji var -->
+            <span>Şeyh Şamil Mahallesi 500/1 Sokak Azel Prime Center Kat:4 No:62 Bağlar/DİYARBAKIR-Türkiye</span> <!-- span içine koyulan adres metni, emojinin hemen yanına gelir -->
+          </div>
+          <div class="contact-item"> <!-- Aynı yapı, bu sefer telefon numarası -->
+            <span>📞</span>
+            <span>+90 553 871 77 12</span>
+          </div>
+          <div class="contact-item"> <!-- Aynı yapı, bu sefer e-posta -->
+            <span>✉</span><span>gnpmekatronik@gmail.com</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom"> <!-- Sayfanın en dibindeki ince şerit -->
+        <p>© 2024 GNP Mekatronik. Tüm hakları saklıdır.</p> <!-- © işareti telif hakkı demek, bu siteyi kopyalayamazsın anlamına gelir -->
+        <p style="color: var(--cyan); font-size: 13px"> Powered by Innovation </p> <!-- style ile direkt buraya CSS yazıyoruz, var(--cyan) CSS dosyasında daha önce tanımlanmış bir rengi kullanıyor, font-size: 13px yazıyı küçültüyor -->
+      </div>
+    </footer> <!-- footer etiketi burada kapanıyor, açılan her etiket mutlaka kapatılmalı -->
+   
+  </body>
+</html>

@@ -1,0 +1,290 @@
+<!doctype html>
+<!-- Bu satır: sayfanın HTML5 olduğunu söyler -->
+<html lang="tr">
+  <!-- Sayfa dili Türkçe -->
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Türkçe harfler düzgün görünsün -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Telefon ve bilgisayarda uyumlu görünüm -->
+    <title>GNP Mekatronik</title>
+    <!-- Tarayıcı sekmesinde görünen başlık -->
+
+    <!-- İnternetten yazı tipleri ekliyoruz -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Orbitron:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <!-- Tasarım için CSS dosyası -->
+  </head>
+  <body>
+    <!-- ÜST MENÜ (NAVBAR) -->
+    <nav>
+      <a href="#" class="logo">
+        <!-- Logo linki -->
+        <div class="logo-icon">GNP</div>
+        <!-- Küçük kutu içinde yazı -->
+        <span class="logo-text">GNP <span>MEKATRONİK</span></span>
+        <!-- Yanında yazı -->
+      </a>
+      <ul class="nav-links">
+        <!-- Menüdeki linkleri liste halinde tutar -->
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <!-- li: liste maddesi, a href: tıklanınca index.html açılır -->
+        <li><a href="Hizmetler.html">Hizmetler</a></li>
+        <!-- Hizmetler sayfasına gider -->
+        <li><a href="Hakkımızda.html">Hakkımızda</a></li>
+        <!-- Hakkımızda sayfasına gider -->
+        <li><a href="GaleriVeProjeler.html">Projeler</a></li>
+        <!-- Projeler sayfasına gider -->
+        <li><a href="iletisim.html">İletişim</a></li>
+        <!-- İletişim sayfasına gider -->
+      </ul>
+    </nav>
+        <section class="hero" id="hero">
+      <!-- Sayfanın ilk büyük bölümü (hero=karşılama alanı), id ile CSS/JS'den hedeflenebilir -->
+      <div class="hero-bg"></div>
+      <!-- Arka plan efekti için boş div, görsel detaylar CSS'de tanımlı -->
+      <div class="grid-lines"></div>
+      <!-- Arka plandaki ızgara/grid çizgileri efekti, tamamen dekoratif -->
+      <div class="hero-visual">
+        <!-- Sağ taraftaki görsel alanını saran kutu -->
+        <img
+          class="hero-img"
+          src="assets/unnamed (21).png"
+          alt="industrial robot"
+        />
+        <!-- Unsplash'tan endüstriyel robot görseli, w=900 genişlik q=80 kalite demek -->
+        <!-- Görsel yüklenemezse veya ekran okuyucularda gösterilen açıklama metni -->
+
+        <div class="hero-overlay"></div>
+        <!-- Görselin üzerine binen yarı saydam karartma/renk katmanı -->
+      </div>
+      <div class="hero-content">
+        <!-- Sol taraftaki tüm yazı ve butonları saran ana kutu -->
+        <div class="hero-badge fade-in">
+          <!-- Küçük etiket/rozet kutusu, fade-in ile sayfa açılınca yavaşça belirir -->
+          <span class="badge-dot"></span>
+          <!-- Etiketin yanındaki küçük renkli nokta, CSS ile şekillendirilmiş -->
+          Teknoloji Üretime Değer Katar
+        </div>
+        <h1 class="fade-in delay-1">
+          <!-- Ana başlık, delay-1 ile badge'den biraz geç belirir -->
+          Endüstriyel <span class="accent">Otomasyon</span> ve Yazılım Çözümleri
+          <!-- "Otomasyon" kelimesi ayrı span içinde çünkü farklı renk/vurgu verilecek -->
+        </h1>
+        <p class="fade-in delay-2">
+          <!-- Açıklama paragrafı, delay-2 ile h1'den biraz daha geç belirir -->
+          Projeniz ile ilgili fikir mi almak istiyorsunuz?
+        </p>
+        <div class="hero-btns fade-in delay-3">
+          <!-- İki butonu yan yana tutan kutu, delay-3 ile onlardan sonra belirir -->
+        </div>
+        <div class="hero-stats fade-in delay-4">
+          <!-- İstatistik kutularını yan yana tutan alan, en son belirir -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ORTA KISIM: Çağrı Alanı (CTA) -->
+    <section class="section" style="padding-top: 100px">
+      <div class="container">
+        <!-- Başlık -->
+        <div
+          class="section-head"
+          style="text-align: center; margin-bottom: 30px"
+        >
+          <h2 style="color: cyan">BİZE ULAŞIN</h2>
+        </div>
+
+        <div class="contact-wrapper">
+          <!-- SOL TARAF: KUTULAR -->
+          <div class="contact-info">
+            <div class="info-box1">Çalışma Saatleri:</div>
+            <div class="info-box">
+              Pazartesi - Çarşamba 9:00–19:00<br />
+              Perşembe - Cuma 9:00–18:00<br />
+              Cumartesi 9:00–18:00<br />
+              Pazar Kapalı
+            </div>
+          </div>
+
+          <!-- SAĞ TARAF: FORM -->
+          <div class="contact-map-form">
+            <form>
+              <div
+                style="
+                  display: flex;
+                  gap: 10px;
+                  width: 100%;
+                  margin-bottom: 15px;
+                "
+              >
+                <input
+                  type="text"
+                  placeholder="Adı *"
+                  required
+                  style="flex: 1; padding: 12px"
+                />
+                <input
+                  type="text"
+                  placeholder="Soyadı *"
+                  required
+                  style="flex: 1; padding: 12px"
+                />
+              </div>
+
+              <div
+                style="
+                  display: flex;
+                  gap: 10px;
+                  width: 100%;
+                  margin-bottom: 15px;
+                "
+              >
+                <input
+                  type="email"
+                  placeholder="E-posta *"
+                  required
+                  style="flex: 1; padding: 12px"
+                />
+                <input
+                  type="text"
+                  placeholder="Telefon"
+                  required
+                  style="flex: 1; padding: 12px"
+                />
+              </div>
+
+              <textarea
+                placeholder="Mesajınız"
+                required
+                style="
+                  width: 100%;
+                  padding: 12px;
+                  height: 120px;
+                  margin-bottom: 15px;
+                "
+              ></textarea>
+
+              <button class="btn btn-send">Gönder</button>
+              <button class="btn btn-delete">Sil</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <div class="services-grid" style="display:flex; flex-wrap:wrap; gap:20px;">
+  <!-- Harita -->
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3147.0043853449474!2d40.185792!3d37.930328!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40751f253800a7d5%3A0x6d3359efdbbd1f51!2sAZEL%20PR%C4%B0ME%20CENTER!5e0!3m2!1str!2sus!4v1779283188477!5m2!1str!2sus"
+    style="flex:1; min-width:300px; height:450px; border:0; margin-bottom:20px;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+
+  <!-- Resim Kartı -->
+  <div class="service-card" style="flex:1; min-width:300px; height:450px; overflow:hidden; margin-bottom:20px;">
+    <div class="svc-img" style="width:100%; height:100%;">
+      <img src="assets/unnamed (21).png" style="width:100%; height:100%; object-fit:cover;" />
+    </div>
+  </div>
+</div>
+
+
+    <!-- ALT KISIM (FOOTER) -->
+    <footer id="footer">
+      <div class="footer-grid">
+        <!-- Alt kısım 4 sütun halinde -->
+
+        <!-- Marka ve sosyal medya -->
+        <div class="footer-brand">
+          <a
+            href="#"
+            class="logo"
+            style="margin-bottom: 1rem; display: inline-flex"
+          >
+            <div class="logo-icon">GNP</div>
+            <!-- Küçük logo -->
+            <span class="logo-text" style="margin-left: 10px"
+              >GNP <span>MEKATRONİK</span></span
+            >
+          </a>
+          <p class="footer-desc">
+            Endüstriyel otomasyon ve yazılım alanlarında yenilikçi çözümler
+            sunarak işletmelerin geleceğini tasarlıyoruz.
+          </p>
+          <div class="socials">
+            <div class="social-btn">in</div>
+            <!-- LinkedIn -->
+            <div class="social-btn">fb</div>
+            <!-- Facebook -->
+            <div class="social-btn">ig</div>
+            <!-- Instagram -->
+            <div class="social-btn">yt</div>
+            <!-- YouTube -->
+          </div>
+        </div>
+
+        <!-- Hızlı linkler -->
+        <div class="footer-col">
+          <h4>Hızlı Linkler</h4>
+          <!-- Küçük başlık -->
+          <ul class="footer-links">
+            <li><a href="#">Ana Sayfa</a></li>
+            <!-- Link -->
+            <li><a href="#">Hizmetlerimiz</a></li>
+            <li><a href="#">Hakkımızda</a></li>
+            <li><a href="#">Projeler</a></li>
+            <li><a href="#">İletişim</a></li>
+          </ul>
+        </div>
+
+        <!-- Hizmetler -->
+        <div class="footer-col">
+          <h4>Hizmetler</h4>
+          <ul class="footer-links">
+            <li><a href="#">AR-GE</a></li>
+            <li><a href="#">Otomasyon</a></li>
+            <li><a href="#">Yazılım</a></li>
+            <li><a href="#">Mobil Uygulama</a></li>
+          </ul>
+        </div>
+
+        <!-- İletişim bilgileri -->
+        <div class="footer-col">
+          <h4>İletişim</h4>
+          <div class="contact-item">
+            <span>📍</span
+            ><span
+              >Şeyh Şamil Mahallesi 500/1 Sokak Azel Prime Center Kat:4 No:62
+              Bağlar/DİYARBAKIR-Türkiye</span
+            >
+            <!-- Adres -->
+          </div>
+          <div class="contact-item">
+            <span>📞</span><span>+90 553 871 77 12</span>
+            <!-- Telefon -->
+          </div>
+          <div class="contact-item">
+            <span>✉</span><span>gnpmekatronik@gmail.com</span>
+            <!-- Mail -->
+          </div>
+        </div>
+      </div>
+
+      <!-- En alt yazı -->
+      <div class="footer-bottom">
+        <p>© 2024 GNP Mekatronik. Tüm hakları saklıdır.</p>
+        <!-- Telif hakkı -->
+        <p style="color: var(--cyan); font-size: 13px">Powered by Innovation</p>
+        <!-- Küçük slogan -->
+      </div>
+    </footer>
+
+    <!-- JavaScript dosyası (ekstra hareketler için) -->
+    <script src="script.js"></script>
+  </body>
+</html>
